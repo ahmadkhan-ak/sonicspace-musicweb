@@ -1,0 +1,751 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --a: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.left {
+    width: 25vw;
+    padding: 10px;
+    position: relative;
+    height: 100vh;
+}
+
+.right {
+    width: 75vw;
+    margin: 16px 0;
+    position: relative;
+    height: 100vh;
+    padding-bottom: 90px;
+}
+
+.desCription {
+    font-size: 12px;
+    color: #b3b3b3;
+
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav .hamburger {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+
+}
+
+.nav .homeBtn {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* home profile */
+.home-profile {
+    background: url(profile.jpg) cover cover;
+    /* background-color: white; */
+    height: 30vh;
+    bottom: 15px;
+    text-align: center;
+    padding: 10px;
+    color: white;
+
+}
+
+.profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+
+    background-image: url("profile.jpg");
+    background-size: cover;
+    background-position: center;
+
+    border: 2px solid #1fdf64;
+    display: block;
+    margin: 0 auto 6px auto;
+}
+
+/* NAME */
+.home-profile h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* ABOUT TEXT */
+.home-profile p {
+    font-size: 11px;
+    color: #b3b3b3;
+    line-height: 1.4;
+    width: 70%;
+    margin: auto;
+}
+
+/* ------------ */
+body.no-scroll {
+    overflow: hidden;
+    height: 100vh;
+}
+
+/* ---------------- */
+.logo {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.home ul li {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding-top: 14px;
+    width: 14px;
+    font-weight: bold;
+
+}
+
+.bg-black {
+    background-color: black;
+    color: white;
+}
+
+.invert {
+    filter: invert(1);
+}
+
+.bg-grey {
+    background-color: #121212;
+}
+
+.heading {
+    display: flex;
+    gap: 15px;
+    padding-top: 14px;
+    padding: 23px 14px;
+    width: 100%;
+    font-weight: bold;
+    align-items: center;
+    font-size: 13px;
+    justify-content: space-between;
+}
+
+#head-1 {
+    display: flex;
+    gap: 10px;
+}
+
+.heading img {
+    width: 25px;
+}
+
+/* CLOSE BUTTON */
+.heading .closeSidebar {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+    color: white;
+    z-index: 30;
+    margin: 5px;
+    display: none;
+}
+
+.library {
+    min-height: 70vh;
+    position: relative;
+    color: white;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(34, 34, 34);
+}
+
+.header>* {
+    padding: 20px;
+}
+
+.spotifyPlaylists {
+    padding: 6px;
+}
+
+
+.cartContainer {
+    margin: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    max-height: 65vh;
+}
+
+.cart {
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #252525;
+    position: relative;
+    transition: all 0.9s;
+}
+
+.cart>* {
+    padding-top: 10px;
+}
+
+.spotifyPlaylists .cart img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.play-btn {
+    width: 30px;
+    height: 30px;
+    background-color: #1fdf64;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    /* better than flex for perfect center */
+    cursor: pointer;
+    position: absolute;
+    right: 14px;
+    top: 98px;
+    opacity: var(--a);
+    transition: all 0.9s ease-out;
+}
+
+.cart:hover {
+    background-color: black;
+    cursor: pointer;
+    --a: 1;
+}
+
+.play-btn i {
+    color: black;
+    font-size: 12px;
+    line-height: 1;
+    margin-bottom: 7px;
+}
+
+.buttons>* {
+    margin: 0 12px;
+}
+
+.navBtn {
+    background: #2a2a2a;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.navBtn:hover {
+    background: #1fdf64;
+    color: black;
+}
+
+/* ==========songlist============ */
+.songlist ul {
+    padding: 0 12px;
+    overflow-y: scroll;
+    max-height: 55vh;
+
+}
+
+.songlist {
+    position: sticky;
+}
+
+.songlist ul li {
+    list-style-type: decimal;
+    display: flex;
+    gap: 12px;
+    cursor: pointer;
+    padding: 12px 0;
+    border: 1px solid rgb(113, 110, 110);
+    margin: 10px 0;
+    padding: 13px;
+    border-radius: 5px;
+    font-size: 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.playnow {
+    display: flex;
+    align-items: center;
+}
+
+.info {
+    width: 300px;
+}
+
+.playnow span {
+    font-size: 0.7rem;
+    padding: 4px;
+}
+
+.playnow i {
+    font-size: 0.8rem;
+}
+
+.playnow i:hover {
+    transform: scale(1.2);
+}
+
+
+/* ================ play bar =================== */
+/* ===== PLAYBAR MAIN ===== */
+.playbar {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+
+    width: 100%;
+    background: #181818;
+    border-radius: 15px;
+    padding: 12px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    /*  */
+}
+
+/* ===== SONG INFO ===== */
+.songinfo {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* SONG TITLE */
+.songinfo .title {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ARTIST */
+.songinfo .artist {
+    font-size: 12px;
+    color: #b3b3b3;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ===== CENTER CONTROLS ===== */
+.center {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ===== BUTTONS ===== */
+.songbuttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.songbuttons i {
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.songbuttons i:hover {
+    transform: scale(1.2);
+}
+
+/* PLAY BUTTON BIG */
+.PlayI {
+    font-size: 30px;
+}
+
+/* ===== TIME ===== */
+.songtime {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* ===== SEEKBAR ===== */
+.seekbar {
+    width: 100%;
+    height: 5px;
+    background: #444;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.seekbar::before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: var(--progress, 0%);
+    background: #1fdf64;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+/* ===== CIRCLE ===== */
+.circle {
+    height: 12px;
+    width: 12px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.seekbar:hover .circle {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+/* ===== VOLUME ===== */
+.volume {
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    cursor: pointer;
+}
+
+#volumeSlider {
+    width: 100px;
+    cursor: pointer;
+}
+
+/* ===== MEDIA QUERIES FOR RESPONSIVE ===== */
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+    /* songlist li & span */
+      .songlist ul li {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    .songlist .info div {
+        font-size: 12px;
+    }
+
+    .playnow span {
+        font-size: 11px;
+    }
+
+    /* header */
+    .header {
+        position: fixed;
+        /* stick to top */
+        top: 0;
+        left: 0;
+        width: 100%;
+
+        z-index: 2;
+        background: #222;
+        /* same as your header */
+
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .heading .closeSidebar {
+        display: block;
+    }
+
+    /* prevent content going under header */
+    .spotifyPlaylists {
+        margin-top: 70px;
+    }
+
+    /*  */
+    .playbar {
+        position: fixed;
+        /* KEY CHANGE */
+        bottom: 0;
+        left: 0;
+        width: 100vw;
+
+        z-index: 1000;
+        border-radius: 0;
+        /* full width clean look */
+    }
+
+
+    /* RIGHT takes full width */
+    .right {
+        width: 100%;
+        height: 100vh;
+        margin: 0;
+        padding-bottom: 120px;
+
+    }
+
+    .right h1 {
+        margin: 14px 0 0 24px;
+        font-size: 26px;
+
+    }
+
+    /* LEFT sidebar hidden by default */
+    .left {
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 75vw;
+        height: 100vh;
+
+        background: black;
+
+        z-index: 2000;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+
+        overflow-y: auto;
+    }
+
+    .left.active {
+        transform: translateX(0);
+    }
+
+    .nav .hamburger {
+        display: block;
+    }
+
+    #close-btn {
+        display: block;
+    }
+
+    /* cards */
+    .cartContainer {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .cart {
+        width: 45%;
+    }
+
+    /* playbar adjustments */
+    .songinfo {
+        width: 35%;
+    }
+
+    .center {
+        width: 40%;
+    }
+
+    .volume {
+        width: 25%;
+    }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+/* songlist li span */
+    .songlist ul li {
+        font-size: 12px;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .songlist .info div {
+        font-size: 11px;
+    }
+
+    .playnow span {
+        font-size: 10px;
+    }
+
+    .playnow i {
+        font-size: 12px;
+    }
+    .header {
+        position: fixed;
+        /* stick to top */
+        top: 0;
+        left: 0;
+        width: 100%;
+
+        z-index: 2;
+        background: #222;
+        /* same as your header */
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .heading .closeSidebar {
+        display: block;
+    }
+
+    /* ------ LAYOUT ------ */
+    .left {
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 75vw;
+        height: 100vh;
+        background: black;
+
+        z-index: 2000;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+
+        overflow-y: auto;
+    }
+
+    /* when active */
+    .left.active {
+        transform: translateX(0);
+    }
+
+    .right {
+        width: 100vw;
+        height: 100vh;
+        margin: 0;
+        padding-top: 50px;
+    }
+
+    .right h1 {
+        margin: -9px 0 10px 30px;
+        font-size: 22px;
+
+    }
+
+    /* ------ HEADER ------ */
+    .header {
+        padding: 10px;
+    }
+
+    .buttons {
+        display: block;
+    }
+
+    .nav .hamburger {
+        display: block;
+    }
+
+    #close-btn {
+        display: block;
+    }
+
+    /* ------ CARDS ------ */
+    .cartContainer {
+        justify-content: center;
+        gap: 15px;
+        margin: 10px;
+        max-height: unset;
+        padding: 0 0 120px 0;
+
+    }
+
+    .cart {
+        width: 90%;
+        padding: 12px;
+    }
+
+    .cart h2 {
+        font-size: 16px;
+    }
+
+    .cart p {
+        font-size: 12px;
+    }
+
+    /* ----- PLAY BUTTON ON CARD ----- */
+    .play-btn {
+        top: 70%;
+        right: 10px;
+        opacity: 1;
+    }
+
+    /* ----- PLAYBAR ----- */
+    .playbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .songinfo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .center {
+        width: 100%;
+    }
+
+    .volume {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* ----- BUTTONS ----- */
+    .songbuttons {
+        gap: 15px;
+    }
+
+    .songbuttons i {
+        font-size: 16px;
+    }
+
+    .PlayI {
+        font-size: 26px;
+    }
+
+    /* ----- SEEKBAR ----- */
+    .seekbar {
+        height: 4px;
+    }
+
+    .seekbar .circle {
+        height: 10px;
+        width: 10px;
+        opacity: 1;
+
+    }
+
+    /* ----- VOLUME ----- */
+    #volumeSlider {
+        width: 70%;
+        opacity: 1;
+    }
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sonicspace-musicweb</title> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container flex">
+
+        <div class="left bg-black bg-black">
+
+            <div class="library bg-grey m-1 p-1">
+                <div class="heading">
+                    <div id="head-1">
+                        <img src="playlist.svg" alt="playlist" class="invert">
+                        <h2>
+                            Songs playlist
+                        </h2>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-xmark closeSidebar"></i>
+                    </div>
+                </div>
+                <div class="songlist">
+                    <ul>
+
+                    </ul>
+                </div>
+            </div>
+            <!-- home profile -->
+            <div class="home-profile bg-grey rounded m-1 p-1">
+                <div class="profile-pic">
+
+                </div>
+                <h3>Sonic Space</h3>
+                <p>Discover music, enjoy beats, and explore albums all in one place🎵</p>
+            </div>
+        </div>
+        <div class="right bg-grey rounded">
+            <div class="header">
+                <div class="nav">
+                    <i class="fa-solid fa-bars hamburger"></i>
+                    <i class="fa-solid fa-house homeBtn"></i>
+                </div>
+                <div class="buttons">
+                    <button class="navBtn" id="libraryBtn">Playlist</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <h1>Songs Albums</h1>
+                <div class="cartContainer">
+                    <!-- ========= -->
+                    <div class="cart">
+                        <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                        <img src="bac.jpg" alt="image">
+                        <h2>Happy Hits!</h2>
+                        <p>Hits to boot your mode and fill you with hapiness</p>
+                    </div>
+                </div>
+                <!-- ====== playbar ===== -->
+                <div class="playbar">
+
+                    <!-- LEFT: SONG INFO + COVER -->
+                    <div class="songinfo">
+                        <img id="cover" src="bac.jpg" width="40">
+                        <div class="text">
+                            <div class="title">No song</div>
+                            <div class="artist">Unknown</div>
+                        </div>
+                    </div>
+
+                    <!-- CENTER: CONTROLS -->
+                    <div class="center">
+
+                        <div class="songbuttons">
+                            <i class="fa-solid fa-shuffle" id="shuffle"></i>
+
+                            <i class="fa-solid fa-backward-step" id="previous"></i>
+                            <i class="fa-solid fa-circle-play PlayI" id="play"></i>
+                            <i class="fa-solid fa-forward-step" id="next"></i>
+
+                            <i class="fa-solid fa-repeat" id="repeat"></i>
+                        </div>
+
+                        <div class="seekbar">
+                            <div class="circle"></div>
+                        </div>
+
+                        <div class="songtime"></div>
+                    </div>
+
+                    <!-- RIGHT: VOLUME -->
+                    <div class="volume">
+                        <i class="fa-solid fa-volume-high" id="volumeIcon"></i>
+                        <input type="range" id="volumeSlider" min="0" max="100" value="100">
+                    </div>
+
+                </div>
+                <!-- ========== -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
