@@ -38,6 +38,7 @@ const themeToggle = $('#themeToggle');
 function setTheme(theme) {
   const light = theme === 'light';
   document.body.classList.toggle('light-theme', light);
+  document.documentElement.dataset.theme = theme;
   themeToggle.innerHTML = `<i class="fa-solid ${light ? 'fa-moon' : 'fa-sun'}" aria-hidden="true"></i><span>${light ? 'Dark' : 'Light'}</span>`;
   const label = `Switch to ${light ? 'dark' : 'light'} theme`;
   themeToggle.setAttribute('aria-label', label);
