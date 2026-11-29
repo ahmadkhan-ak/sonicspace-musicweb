@@ -1,6 +1,751 @@
-:root{--bg:#0b0b0d;--panel:#111114;--panel-soft:#17171b;--text:#f6f4ef;--muted:#89888c;--line:#252529;--lime:#d2f36b;--lilac:#b9a1ff;--font:'DM Sans',sans-serif;--display:'Space Grotesk',sans-serif;--player-height:94px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);-webkit-font-smoothing:antialiased}button,a,input{font:inherit}button{color:inherit}.app-shell{min-height:100vh;padding-bottom:var(--player-height)}.sidebar{width:248px;background:#0e0e10;border-right:1px solid #202024;position:fixed;inset:0 auto var(--player-height) 0;z-index:5;padding:28px 18px 18px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font:700 19px var(--display);letter-spacing:-.8px;padding:0 8px}.brand-mark{width:30px;height:30px;border-radius:9px;background:var(--lime);color:#10110b;display:grid;place-items:center;font-size:15px}.brand-light{font-weight:400;color:#acabb0}.side-nav{display:grid;gap:5px;margin-top:45px}.side-link{height:42px;padding:0 12px;border-radius:8px;display:flex;align-items:center;gap:13px;color:#aaa9ae;text-decoration:none;font-size:13px;border:0;background:none;text-align:left;cursor:pointer;transition:.2s}.side-link i{width:17px;text-align:center;font-size:15px}.side-link:hover,.side-link.active{background:#1b1b1f;color:#fff}.side-link.active i{color:var(--lime)}.side-rule{height:1px;background:var(--line);margin:22px 2px}.library-heading{padding:0 8px;display:flex;align-items:center;justify-content:space-between;font-size:9px;letter-spacing:1.15px;font-weight:700;color:#77767b}.live-dot{width:6px;height:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px #d2f36980}.songlist{overflow:auto;margin:14px -4px 0;flex:1}.songlist ul{list-style:none;margin:0;padding:0 4px}.songlist li{min-height:55px;display:flex;align-items:center;gap:10px;padding:8px;border-radius:7px;cursor:pointer;color:#e8e7e5;transition:.18s}.songlist li:not(.empty-queue):hover,.songlist li.is-current{background:#1a1a1e}.track-index{font-size:10px;color:#777;width:14px;text-align:center}.track-copy{min-width:0;flex:1}.track-name{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.track-artist{font-size:10px;color:#838287;margin-top:4px}.track-action{font-size:11px;color:var(--lime);opacity:0}.songlist li:hover .track-action,.songlist li.is-current .track-action{opacity:1}.empty-queue{font-size:11px;color:#858489;line-height:1.6;padding:12px 9px}.sidebar-bottom{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:15px 3px 0}.profile-pic,.profile-mini{display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#d4f56d,#7a9f24);color:#171b08;font:700 12px var(--display)}.profile-pic{width:32px;height:32px}.sidebar-bottom>div:nth-child(2){display:grid;gap:4px;flex:1}.sidebar-bottom strong{font-size:11px;font-weight:600}.sidebar-bottom span{font-size:10px;color:#86858a}.sidebar-bottom>i{color:#888;font-size:13px}.main-content{margin-left:248px;min-height:100vh;padding:0 5.2%}.topbar{height:74px;display:flex;align-items:center;gap:17px;border-bottom:1px solid #1b1b1e}.history-buttons{display:flex;gap:8px}.icon-button{width:31px;height:31px;border:1px solid #27272b;border-radius:50%;background:#151518;color:#c8c7ca;display:grid;place-items:center;cursor:pointer;transition:.2s}.icon-button:hover{color:#fff;border-color:#555}.icon-button i{font-size:11px}.menu-button{display:none}.search-box{height:38px;width:min(350px,43vw);background:#17171a;border:1px solid #252529;border-radius:7px;display:flex;align-items:center;gap:10px;padding:0 12px;margin-left:6px;color:#929197}.search-box>i{font-size:12px}.search-box input{width:100%;background:none;border:0;outline:0;color:#eee;font-size:11px}.search-box input::placeholder{color:#77767d}.search-box kbd{font:10px var(--font);border:1px solid #36363b;border-radius:4px;padding:3px 5px;color:#777;white-space:nowrap}.profile-button{margin-left:auto;height:34px;display:flex;align-items:center;gap:8px;border:1px solid #29292d;background:#141417;border-radius:20px;padding:0 9px;color:#d1d0d2;font-size:10px;cursor:pointer}.profile-button>i{font-size:8px;color:#89888d}.profile-mini{width:21px;height:21px;font-size:9px}.hero{height:390px;position:relative;overflow:hidden;display:flex;align-items:center;background:radial-gradient(ellipse at 77% 53%,#302c35 0,#1b1a20 24%,#111114 56%,#0e0e10 78%);border-bottom:1px solid #202024}.hero-copy{position:relative;z-index:2;padding-left:4.5%;padding-top:4px}.eyebrow{display:flex;align-items:center;gap:9px;color:#aaa9af;font-size:9px;font-weight:700;letter-spacing:1.65px}.eyebrow-line{width:17px;height:1px;background:var(--lime)}.hero h1{font:500 clamp(43px,5vw,65px)/.99 var(--display);letter-spacing:-3px;margin:20px 0 14px}.hero h1 em{font-style:normal;color:var(--lime)}.hero-copy>p{font-size:12px;color:#a6a5aa;margin:0;max-width:320px;line-height:1.7}.hero-cta{display:inline-flex;align-items:center;gap:23px;text-decoration:none;margin-top:23px;background:var(--lime);color:#17190f;border-radius:5px;padding:11px 13px;font-size:10px;font-weight:700;transition:transform .2s,box-shadow .2s}.hero-cta:hover{transform:translateY(-2px);box-shadow:0 7px 24px #d2f36935}.hero-cta i{font-size:9px}.hero-footnote{margin-top:30px;display:flex;align-items:center;gap:9px;color:#8e8d93;font-size:9px}.pulse-bars{height:13px;display:flex;align-items:center;gap:2px}.pulse-bars i{width:2px;background:var(--lime);border-radius:2px;animation:bar .9s ease-in-out infinite alternate}.pulse-bars i:nth-child(1){height:5px}.pulse-bars i:nth-child(2){height:11px;animation-delay:.18s}.pulse-bars i:nth-child(3){height:7px;animation-delay:.35s}.pulse-bars i:nth-child(4){height:10px;animation-delay:.52s}@keyframes bar{to{height:3px;opacity:.5}}.hero-art{position:absolute;right:5%;top:0;height:100%;width:48%;display:grid;place-items:center}.hero-disc{width:245px;height:245px;border-radius:50%;position:relative;z-index:1;background:repeating-radial-gradient(circle at center,#211d25 0 1px,#3b3540 2px,#211d25 3px,#201d23 5px);box-shadow:0 16px 70px #0008,0 0 48px #b9a1ff13;animation:float 6s ease-in-out infinite}.hero-disc:before,.hero-disc:after{content:"";position:absolute;border-radius:50%;inset:27px;border:1px solid #c6b5dc20}.hero-disc:after{inset:55px;border-color:#d2f36b25}.disc-label{position:absolute;inset:50%;transform:translate(-50%,-50%);width:71px;height:71px;border-radius:50%;background:linear-gradient(145deg,#d3f46b,#a4be4d);display:grid;place-items:center;color:#20230e;font-size:22px;box-shadow:0 0 0 5px #19171a}.orbit{position:absolute;width:308px;height:308px;border:1px solid #d3d0dd1c;border-radius:50%;animation:spin 28s linear infinite}.orbit-one:before{content:"";position:absolute;width:8px;height:8px;background:var(--lime);border-radius:50%;top:38px;left:63px;box-shadow:0 0 18px var(--lime)}.orbit-two{width:365px;height:180px;transform:rotate(-32deg);border-color:#d7d3dc12;animation-duration:40s}.art-spark{position:absolute;color:var(--lime);font-size:21px}.spark-one{right:14%;top:25%;animation:twinkle 2.7s ease-in-out infinite}.spark-two{left:15%;bottom:28%;color:#c2a7ff;font-size:17px;animation:twinkle 3.2s ease-in-out infinite reverse}.art-caption{position:absolute;bottom:37px;right:0;font-size:8px;letter-spacing:1.4px;color:#747279}.art-caption span{color:var(--lime);padding:0 5px}.hero-index{position:absolute;bottom:23px;left:4.5%;color:#c4c2c6;font:10px var(--display);letter-spacing:.7px}.hero-index span{color:#67666b;padding:0 4px}.section-wrap{padding:46px 0 52px}.section-heading{display:flex;align-items:flex-end;justify-content:space-between}.section-heading h2{font:500 clamp(23px,2.5vw,31px)/1.2 var(--display);letter-spacing:-1.1px;margin:11px 0 6px}.section-heading h2 span{color:var(--lime)}.section-subtitle{margin:0;color:#89888e;font-size:11px}.text-link{color:#d2d0d5;text-decoration:none;font-size:10px;margin-bottom:3px}.text-link i{font-size:9px;margin-left:7px;color:var(--lime);transition:transform .2s}.text-link:hover i{transform:translateX(3px)}.filter-row{display:flex;gap:7px;margin:24px 0 19px;flex-wrap:wrap}.filter-chip{padding:7px 12px;border:1px solid #2a2a2f;border-radius:20px;background:transparent;color:#aaa9ae;font-size:9px;cursor:pointer;transition:.2s}.filter-chip:hover,.filter-chip.active{background:var(--lime);border-color:var(--lime);color:#17190f}.album-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:19px 15px}.album-card{min-width:0;padding:9px 9px 12px;border:1px solid transparent;border-radius:8px;cursor:pointer;animation:rise .55s both;transition:background .25s,border-color .25s,transform .25s}.album-card:hover{background:#17171a;border-color:#26262a;transform:translateY(-3px)}.album-art{aspect-ratio:1/1;border-radius:5px;position:relative;overflow:hidden;display:grid;place-items:center;background:var(--art);isolation:isolate}.album-art:before{content:"";position:absolute;inset:-40%;background:repeating-radial-gradient(ellipse at 50% 50%,transparent 0 9px,#ffffff17 10px 11px,transparent 12px 22px);transform:rotate(var(--tilt,0deg));transition:transform 1.1s}.album-card:hover .album-art:before{transform:rotate(calc(var(--tilt,0deg) + 17deg)) scale(1.1)}.album-art:after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,#ffffff22,transparent 52%,#0005);z-index:-1}.cover-symbol{width:75px;height:75px;border-radius:50%;display:grid;place-items:center;color:var(--symbol);font:500 28px var(--display);border:1px solid #ffffff66;box-shadow:0 0 0 8px #ffffff12,0 15px 35px #0005;background:linear-gradient(145deg,#ffffff37,#ffffff08);backdrop-filter:blur(2px);transform:rotate(-9deg);transition:transform .4s}.album-card:hover .cover-symbol{transform:rotate(0) scale(1.06)}.cover-edition{position:absolute;left:10px;top:10px;font:8px var(--display);letter-spacing:1.1px;color:#ffffffd9}.cover-stamp{position:absolute;right:11px;bottom:9px;font:8px var(--display);letter-spacing:1px;color:#ffffffb7}.album-play{position:absolute;width:38px;height:38px;border:0;border-radius:50%;background:var(--lime);color:#14150d;right:10px;bottom:10px;display:grid;place-items:center;opacity:0;transform:translateY(6px);cursor:pointer;box-shadow:0 5px 15px #0005;transition:.22s}.album-play i{font-size:12px;margin-left:2px}.album-card:hover .album-play,.album-card:focus-within .album-play{opacity:1;transform:translateY(0)}.album-meta{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.album-meta h3{font:600 13px var(--display);letter-spacing:-.25px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.album-number{font-size:8px;color:#77767d;letter-spacing:.7px}.album-description{font-size:10px;color:#8c8b90;margin:5px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.album-count{font-size:9px;color:#77767d;margin-top:9px}.album-count i{font-size:8px;color:#b6b5ba;margin-right:5px}.site-footer{height:68px;border-top:1px solid #242428;display:flex;align-items:center;justify-content:space-between;color:#77767d;font-size:9px}.footer-brand{font-size:14px;padding:0}.footer-brand .brand-mark{width:23px;height:23px;font-size:11px;border-radius:7px}.footer-star{color:var(--lime);margin-left:5px}.site-footer>a:last-child{color:#aaa9ae;text-decoration:none}.player{position:fixed;z-index:20;left:0;right:0;bottom:0;height:var(--player-height);border-top:1px solid #2b2b30;background:rgba(17,17,20,.96);backdrop-filter:blur(20px);display:grid;grid-template-columns:1fr minmax(280px,1.1fr) 1fr;align-items:center;padding:0 22px;gap:30px}.now-playing{min-width:0;display:flex;align-items:center;gap:11px}.now-playing img{width:49px;height:49px;object-fit:cover;border-radius:5px;background:#222}.now-playing-copy{min-width:0}.player-title{font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.player-artist{font-size:9px;color:#89888e;margin-top:5px}.player-heart{border:0;background:none;color:#85848a;padding:5px;cursor:pointer;font-size:13px}.player-heart.liked{color:var(--lime)}.player-main{min-width:0;display:grid;gap:9px}.player-controls{display:flex;justify-content:center;align-items:center;gap:17px}.control-button{width:24px;height:24px;border:0;background:none;color:#95949a;display:grid;place-items:center;cursor:pointer;transition:color .2s,transform .2s}.control-button:hover{color:white;transform:scale(1.1)}.control-button i{font-size:12px}.primary-control{background:#f4f2ed;color:#111;width:31px;height:31px;border-radius:50%}.primary-control:hover{background:var(--lime);color:#111}.primary-control i{font-size:11px;margin-left:2px}.control-button.active{color:var(--lime)}.progress-row{display:flex;align-items:center;gap:9px;color:#85848a;font-size:8px;font-variant-numeric:tabular-nums}.progress-row input{width:100%;margin:0;accent-color:var(--lime);height:3px;cursor:pointer}.player-extras{display:flex;align-items:center;justify-content:flex-end;gap:7px}.volume-icon{width:20px}.player-extras input{width:min(95px,45%);height:3px;accent-color:var(--lime);cursor:pointer}.queue-toggle{margin-left:9px;border-left:1px solid #303035;padding-left:12px;width:32px}.sidebar-scrim{display:none}.no-results{grid-column:1/-1;padding:34px 10px;color:#aaa;font-size:12px}.album-card[hidden]{display:none}@keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-10px) rotate(-2deg)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes twinkle{50%{opacity:.35;transform:scale(.75) rotate(25deg)}}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:1100px){.main-content{padding:0 4%}.album-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{height:360px}.hero-art{right:1%;width:44%}.hero-disc{width:215px;height:215px}.orbit{width:275px;height:275px}.orbit-two{width:325px;height:160px}.player{gap:15px;padding:0 15px}}
-@media(max-width:760px){:root{--player-height:78px}.sidebar{width:min(290px,84vw);bottom:0;z-index:31;transform:translateX(-102%);transition:transform .28s ease;box-shadow:20px 0 50px #0008}.sidebar.open{transform:translateX(0)}.sidebar-scrim{position:fixed;inset:0;background:#0009;z-index:30}.sidebar-scrim.visible{display:block}.main-content{margin-left:0;padding:0 20px}.topbar{height:62px;gap:11px}.menu-button{display:grid}.history-buttons{display:none}.search-box{width:auto;flex:1;margin:0;height:35px}.search-box kbd{display:none}.profile-button{padding:0;border:0;background:none}.profile-button>span:not(.profile-mini),.profile-button>i{display:none}.hero{height:353px;margin:0 -20px;padding:0 20px}.hero-copy{padding-left:1%;max-width:62%}.hero h1{font-size:50px;letter-spacing:-2.8px}.hero-copy>p{font-size:11px;max-width:235px}.hero-art{width:48%;right:-10%;opacity:.85}.hero-disc{width:170px;height:170px}.disc-label{width:53px;height:53px;font-size:17px}.orbit{width:215px;height:215px}.orbit-two{width:250px;height:125px}.art-caption{display:none}.hero-index{left:5%;bottom:16px}.section-wrap{padding:35px 0 38px}.section-heading h2{font-size:24px}.section-subtitle{font-size:10px;max-width:260px;line-height:1.5}.text-link{font-size:9px;white-space:nowrap}.filter-row{margin:20px 0 14px}.album-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.album-card{padding:6px 6px 10px}.cover-symbol{width:61px;height:61px;font-size:23px}.album-meta h3{font-size:11px}.album-description{font-size:9px}.album-count{font-size:8px}.album-play{width:32px;height:32px;opacity:1;transform:none}.site-footer{height:61px}.footer-brand{font-size:12px}.site-footer>span{display:none}.player{grid-template-columns:minmax(0,1fr) auto;height:var(--player-height);gap:9px;padding:0 12px}.now-playing{gap:8px}.now-playing img{width:43px;height:43px}.player-title{font-size:10px}.player-artist{font-size:8px}.player-heart{display:none}.player-main{gap:3px}.player-controls{gap:13px}.player-controls #shuffle,.player-controls #repeat{display:none}.primary-control{width:29px;height:29px}.progress-row{gap:6px}.player-extras{display:none}}
-@media(max-width:390px){.hero h1{font-size:44px}.hero-art{right:-18%}.section-heading{align-items:center}.section-heading h2{font-size:21px}.text-link{font-size:8px}.profile-button{display:none}.album-meta h3{font-size:10px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --a: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.left {
+    width: 25vw;
+    padding: 10px;
+    position: relative;
+    height: 100vh;
+}
+
+.right {
+    width: 75vw;
+    margin: 16px 0;
+    position: relative;
+    height: 100vh;
+    padding-bottom: 90px;
+}
+
+.desCription {
+    font-size: 12px;
+    color: #b3b3b3;
+
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav .hamburger {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+
+}
+
+.nav .homeBtn {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* home profile */
+.home-profile {
+    background: url(profile.jpg) cover cover;
+    /* background-color: white; */
+    height: 30vh;
+    bottom: 15px;
+    text-align: center;
+    padding: 10px;
+    color: white;
+
+}
+
+.profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+
+    background-image: url("profile.jpg");
+    background-size: cover;
+    background-position: center;
+
+    border: 2px solid #1fdf64;
+    display: block;
+    margin: 0 auto 6px auto;
+}
+
+/* NAME */
+.home-profile h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* ABOUT TEXT */
+.home-profile p {
+    font-size: 11px;
+    color: #b3b3b3;
+    line-height: 1.4;
+    width: 70%;
+    margin: auto;
+}
+
+/* ------------ */
+body.no-scroll {
+    overflow: hidden;
+    height: 100vh;
+}
+
+/* ---------------- */
+.logo {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.home ul li {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding-top: 14px;
+    width: 14px;
+    font-weight: bold;
+
+}
+
+.bg-black {
+    background-color: black;
+    color: white;
+}
+
+.invert {
+    filter: invert(1);
+}
+
+.bg-grey {
+    background-color: #121212;
+}
+
+.heading {
+    display: flex;
+    gap: 15px;
+    padding-top: 14px;
+    padding: 23px 14px;
+    width: 100%;
+    font-weight: bold;
+    align-items: center;
+    font-size: 13px;
+    justify-content: space-between;
+}
+
+#head-1 {
+    display: flex;
+    gap: 10px;
+}
+
+.heading img {
+    width: 25px;
+}
+
+/* CLOSE BUTTON */
+.heading .closeSidebar {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+    color: white;
+    z-index: 30;
+    margin: 5px;
+    display: none;
+}
+
+.library {
+    min-height: 70vh;
+    position: relative;
+    color: white;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(34, 34, 34);
+}
+
+.header>* {
+    padding: 20px;
+}
+
+.spotifyPlaylists {
+    padding: 6px;
+}
+
+
+.cartContainer {
+    margin: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    max-height: 65vh;
+}
+
+.cart {
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #252525;
+    position: relative;
+    transition: all 0.9s;
+}
+
+.cart>* {
+    padding-top: 10px;
+}
+
+.spotifyPlaylists .cart img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.play-btn {
+    width: 30px;
+    height: 30px;
+    background-color: #1fdf64;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    /* better than flex for perfect center */
+    cursor: pointer;
+    position: absolute;
+    right: 14px;
+    top: 98px;
+    opacity: var(--a);
+    transition: all 0.9s ease-out;
+}
+
+.cart:hover {
+    background-color: black;
+    cursor: pointer;
+    --a: 1;
+}
+
+.play-btn i {
+    color: black;
+    font-size: 12px;
+    line-height: 1;
+    margin-bottom: 7px;
+}
+
+.buttons>* {
+    margin: 0 12px;
+}
+
+.navBtn {
+    background: #2a2a2a;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.navBtn:hover {
+    background: #1fdf64;
+    color: black;
+}
+
+/* ==========songlist============ */
+.songlist ul {
+    padding: 0 12px;
+    overflow-y: scroll;
+    max-height: 55vh;
+
+}
+
+.songlist {
+    position: sticky;
+}
+
+.songlist ul li {
+    list-style-type: decimal;
+    display: flex;
+    gap: 12px;
+    cursor: pointer;
+    padding: 12px 0;
+    border: 1px solid rgb(113, 110, 110);
+    margin: 10px 0;
+    padding: 13px;
+    border-radius: 5px;
+    font-size: 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.playnow {
+    display: flex;
+    align-items: center;
+}
+
+.info {
+    width: 300px;
+}
+
+.playnow span {
+    font-size: 0.7rem;
+    padding: 4px;
+}
+
+.playnow i {
+    font-size: 0.8rem;
+}
+
+.playnow i:hover {
+    transform: scale(1.2);
+}
+
+
+/* ================ play bar =================== */
+/* ===== PLAYBAR MAIN ===== */
+.playbar {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+
+    width: 100%;
+    background: #181818;
+    border-radius: 15px;
+    padding: 12px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    /*  */
+}
+
+/* ===== SONG INFO ===== */
+.songinfo {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* SONG TITLE */
+.songinfo .title {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ARTIST */
+.songinfo .artist {
+    font-size: 12px;
+    color: #b3b3b3;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ===== CENTER CONTROLS ===== */
+.center {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ===== BUTTONS ===== */
+.songbuttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.songbuttons i {
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.songbuttons i:hover {
+    transform: scale(1.2);
+}
+
+/* PLAY BUTTON BIG */
+.PlayI {
+    font-size: 30px;
+}
+
+/* ===== TIME ===== */
+.songtime {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* ===== SEEKBAR ===== */
+.seekbar {
+    width: 100%;
+    height: 5px;
+    background: #444;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.seekbar::before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: var(--progress, 0%);
+    background: #1fdf64;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+/* ===== CIRCLE ===== */
+.circle {
+    height: 12px;
+    width: 12px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.seekbar:hover .circle {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+/* ===== VOLUME ===== */
+.volume {
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    cursor: pointer;
+}
+
+#volumeSlider {
+    width: 100px;
+    cursor: pointer;
+}
+
+/* ===== MEDIA QUERIES FOR RESPONSIVE ===== */
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+    /* songlist li & span */
+      .songlist ul li {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    .songlist .info div {
+        font-size: 12px;
+    }
+
+    .playnow span {
+        font-size: 11px;
+    }
+
+    /* header */
+    .header {
+        position: fixed;
+        /* stick to top */
+        top: 0;
+        left: 0;
+        width: 100%;
+
+        z-index: 2;
+        background: #222;
+        /* same as your header */
+
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .heading .closeSidebar {
+        display: block;
+    }
+
+    /* prevent content going under header */
+    .spotifyPlaylists {
+        margin-top: 70px;
+    }
+
+    /*  */
+    .playbar {
+        position: fixed;
+        /* KEY CHANGE */
+        bottom: 0;
+        left: 0;
+        width: 100vw;
+
+        z-index: 1000;
+        border-radius: 0;
+        /* full width clean look */
+    }
+
+
+    /* RIGHT takes full width */
+    .right {
+        width: 100%;
+        height: 100vh;
+        margin: 0;
+        padding-bottom: 120px;
+
+    }
+
+    .right h1 {
+        margin: 14px 0 0 24px;
+        font-size: 26px;
+
+    }
+
+    /* LEFT sidebar hidden by default */
+    .left {
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 75vw;
+        height: 100vh;
+
+        background: black;
+
+        z-index: 2000;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+
+        overflow-y: auto;
+    }
+
+    .left.active {
+        transform: translateX(0);
+    }
+
+    .nav .hamburger {
+        display: block;
+    }
+
+    #close-btn {
+        display: block;
+    }
+
+    /* cards */
+    .cartContainer {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .cart {
+        width: 45%;
+    }
+
+    /* playbar adjustments */
+    .songinfo {
+        width: 35%;
+    }
+
+    .center {
+        width: 40%;
+    }
+
+    .volume {
+        width: 25%;
+    }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+/* songlist li span */
+    .songlist ul li {
+        font-size: 12px;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .songlist .info div {
+        font-size: 11px;
+    }
+
+    .playnow span {
+        font-size: 10px;
+    }
+
+    .playnow i {
+        font-size: 12px;
+    }
+    .header {
+        position: fixed;
+        /* stick to top */
+        top: 0;
+        left: 0;
+        width: 100%;
+
+        z-index: 2;
+        background: #222;
+        /* same as your header */
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .heading .closeSidebar {
+        display: block;
+    }
+
+    /* ------ LAYOUT ------ */
+    .left {
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 75vw;
+        height: 100vh;
+        background: black;
+
+        z-index: 2000;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+
+        overflow-y: auto;
+    }
+
+    /* when active */
+    .left.active {
+        transform: translateX(0);
+    }
+
+    .right {
+        width: 100vw;
+        height: 100vh;
+        margin: 0;
+        padding-top: 50px;
+    }
+
+    .right h1 {
+        margin: -9px 0 10px 30px;
+        font-size: 22px;
+
+    }
+
+    /* ------ HEADER ------ */
+    .header {
+        padding: 10px;
+    }
+
+    .buttons {
+        display: block;
+    }
+
+    .nav .hamburger {
+        display: block;
+    }
+
+    #close-btn {
+        display: block;
+    }
+
+    /* ------ CARDS ------ */
+    .cartContainer {
+        justify-content: center;
+        gap: 15px;
+        margin: 10px;
+        max-height: unset;
+        padding: 0 0 120px 0;
+
+    }
+
+    .cart {
+        width: 90%;
+        padding: 12px;
+    }
+
+    .cart h2 {
+        font-size: 16px;
+    }
+
+    .cart p {
+        font-size: 12px;
+    }
+
+    /* ----- PLAY BUTTON ON CARD ----- */
+    .play-btn {
+        top: 70%;
+        right: 10px;
+        opacity: 1;
+    }
+
+    /* ----- PLAYBAR ----- */
+    .playbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .songinfo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .center {
+        width: 100%;
+    }
+
+    .volume {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* ----- BUTTONS ----- */
+    .songbuttons {
+        gap: 15px;
+    }
+
+    .songbuttons i {
+        font-size: 16px;
+    }
+
+    .PlayI {
+        font-size: 26px;
+    }
+
+    /* ----- SEEKBAR ----- */
+    .seekbar {
+        height: 4px;
+    }
+
+    .seekbar .circle {
+        height: 10px;
+        width: 10px;
+        opacity: 1;
+
+    }
+
+    /* ----- VOLUME ----- */
+    #volumeSlider {
+        width: 70%;
+        opacity: 1;
+    }
+}
