@@ -52,9 +52,9 @@
   .progress-row{font-size:7px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-.theme-toggle{-webkit-appearance:none;appearance:none;height:32px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 12px;border:1px solid var(--lime);border-radius:18px;background:var(--lime);color:#17190f;font-size:10px;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s,color .2s;white-space:nowrap;flex:0 0 auto;line-height:1}
-.theme-toggle i{font-size:11px;color:#17190f}
-.theme-toggle:hover{border-color:var(--lime);filter:brightness(1.06)}
+.theme-toggle{height:32px;display:flex;align-items:center;gap:7px;padding:0 10px;border:1px solid #29292d;border-radius:18px;background:#151518;color:#d5d4d7;font-size:10px;cursor:pointer;transition:background .2s,border-color .2s,color .2s;white-space:nowrap}
+.theme-toggle i{font-size:11px;color:var(--lime)}
+.theme-toggle:hover{border-color:#666}
 body,.sidebar,.topbar,.player,.search-box,.profile-button,.icon-button,.filter-chip,.album-card,.site-footer{transition:background-color .22s,color .22s,border-color .22s}
 body.light-theme{--bg:#f3f2ed;--panel:#fff;--panel-soft:#e9e8e2;--text:#22231f;--muted:#6f706a;--line:#deded6;background:var(--bg);color:var(--text)}
 .light-theme .sidebar{background:#faf9f5;border-color:#e1e0d9}
@@ -69,9 +69,7 @@ body.light-theme{--bg:#f3f2ed;--panel:#fff;--panel-soft:#e9e8e2;--text:#22231f;-
 .light-theme .track-index{color:#85867e}
 .light-theme .main-content{background:var(--bg)}
 .light-theme .topbar{border-color:#deded7}
-.light-theme .search-box,.light-theme .profile-button,.light-theme .icon-button{background:#fff;border-color:#deded7;color:#42433e}
-.light-theme .theme-toggle{background:#25261f;border-color:#25261f;color:#fff}
-.light-theme .theme-toggle i{color:var(--lime)}
+.light-theme .search-box,.light-theme .profile-button,.light-theme .icon-button,.light-theme .theme-toggle{background:#fff;border-color:#deded7;color:#42433e}
 .light-theme .search-box input{color:#292a25}
 .light-theme .search-box input::placeholder{color:#85867e}
 .light-theme .search-box kbd{border-color:#ddd;color:#777}
