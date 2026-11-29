@@ -9,14 +9,14 @@ const artwork = [
   {bg:'linear-gradient(135deg,#8b6377,#3b2936)',symbol:'∞',color:'#ffd5e4',tilt:'11deg'}
 ];
 const albums = [
-  {name:'Kifaayat Shah', description:'A warm place to begin again.', mood:'chill', label:'THE FIRST LIGHT', mark:'01'},
-  {name:'After Hours', description:'Soft edges for late nights.', mood:'chill', label:'NIGHT NOTES', mark:'02'},
-  {name:'Velvet Skies', description:'Easy listening, open windows.', mood:'chill', label:'SLOW GLOW', mark:'03'},
-  {name:'Open Roads', description:'A soundtrack for the long way.', mood:'energy', label:'MILE MARKERS', mark:'04'},
-  {name:'Golden Hour', description:'The last light, held a little longer.', mood:'energy', label:'WARM LIGHT', mark:'05'},
-  {name:'Quiet Focus', description:'A little space to think clearly.', mood:'focus', label:'IN THE ZONE', mark:'06'},
-  {name:'Daydreams', description:'Let your mind take the scenic route.', mood:'focus', label:'SOFT SIGNAL', mark:'07'},
-  {name:'New Beginnings', description:'Fresh starts have their own sound.', mood:'energy', label:'SIDE A', mark:'08'}
+  {name:'Album 1', description:'Your first collection.', mood:'chill', label:'ALBUM 01', mark:'01'},
+  {name:'Album 2', description:'Your second collection.', mood:'chill', label:'ALBUM 02', mark:'02'},
+  {name:'Album 3', description:'Your third collection.', mood:'chill', label:'ALBUM 03', mark:'03'},
+  {name:'Album 4', description:'Your fourth collection.', mood:'energy', label:'ALBUM 04', mark:'04'},
+  {name:'Album 5', description:'Your fifth collection.', mood:'energy', label:'ALBUM 05', mark:'05'},
+  {name:'Album 6', description:'Your sixth collection.', mood:'focus', label:'ALBUM 06', mark:'06'},
+  {name:'Album 7', description:'Your seventh collection.', mood:'focus', label:'ALBUM 07', mark:'07'},
+  {name:'Album 8', description:'Your eighth collection.', mood:'energy', label:'ALBUM 08', mark:'08'}
 ];
 
 const audio = new Audio();
@@ -33,6 +33,25 @@ const $ = selector => document.querySelector(selector);
 const songList = $('#songList');
 const albumGrid = $('#albumGrid');
 const seekbar = $('#seekbar');
+const themeToggle = $('#themeToggle');
+
+function setTheme(theme) {
+  const light = theme === 'light';
+  document.body.classList.toggle('light-theme', light);
+  themeToggle.innerHTML = `<i class="fa-solid ${light ? 'fa-moon' : 'fa-sun'}" aria-hidden="true"></i><span>${light ? 'Dark' : 'Light'}</span>`;
+  const label = `Switch to ${light ? 'dark' : 'light'} theme`;
+  themeToggle.setAttribute('aria-label', label);
+  themeToggle.title = label;
+}
+
+let savedTheme = 'dark';
+try { savedTheme = localStorage.getItem('sonicspace-theme') || 'dark'; } catch (_) {}
+setTheme(savedTheme);
+themeToggle.addEventListener('click', () => {
+  const nextTheme = document.body.classList.contains('light-theme') ? 'dark' : 'light';
+  setTheme(nextTheme);
+  try { localStorage.setItem('sonicspace-theme', nextTheme); } catch (_) {}
+});
 
 function parseTrack(file) {
   const clean = file.replace(/\.mp3$/i, '');
