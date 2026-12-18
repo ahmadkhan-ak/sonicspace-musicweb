@@ -86,6 +86,15 @@ body {
 }
 .library .songlist ul { max-height: none; overflow: visible; }
 
+/* Let the document scroll so the main navigation can stay pinned to the top. */
+.right { overflow: visible; }
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+.left.active { z-index: 30; }
+
 /* Self-contained icon glyphs keep every control visible without a remote font. */
 i[class*="fa-"] {
     display: inline-grid;
