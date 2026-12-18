@@ -194,7 +194,8 @@ async function loadSongs(folder, autoplayFirst = false) {
 function showAlbums() {
 
     let albums = ["album-1", "album-2", "album-3"];
-    let desCription = ["click the album to play song and see playlist on sidebar"]
+    let albumNames = ["After Hours", "Quiet Corners", "Open Roads"];
+    let albumDescriptions = ["Warm sounds for the slow evenings.", "A softer place to land and unwind.", "Good company for wherever you go."];
     let container = document.querySelector(".cartContainer");
 
     container.innerHTML = "";
@@ -207,14 +208,17 @@ function showAlbums() {
 
         let card = document.createElement("div");
         card.classList.add("cart");
+        card.setAttribute("role", "button");
+        card.setAttribute("tabindex", "0");
+        card.setAttribute("aria-label", `Play ${albumNames[index]}`);
 
         card.innerHTML = `
             <div class="play-btn">
                 <i class="fa-solid fa-play albumIcon"></i>
             </div>
             <img src="${path}cover.jpg" onerror="this.src='bac.jpg'">
-            <h2>${album}</h2>
-            <p class= "desCription"> ${desCription} </p>
+            <h2>${albumNames[index]}</h2>
+            <p class="desCription">${albumDescriptions[index]}</p>
         `;
 
         let icon = card.querySelector(".albumIcon");
@@ -234,6 +238,12 @@ function showAlbums() {
                 }
             }
         });
+        card.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                card.click();
+            }
+        });
 
         container.appendChild(card);
     });
@@ -245,6 +255,24 @@ function showAlbums() {
 
 // ================= MAIN =================
 function main() {
+
+    // Restore the visitor's preferred appearance and keep it across visits.
+    const themeToggle = document.getElementById("themeToggle");
+    const themeIcon = themeToggle.querySelector("i");
+    const savedTheme = localStorage.getItem("sonicspace-theme");
+    const applyTheme = (theme) => {
+        document.documentElement.dataset.theme = theme;
+        const light = theme === "light";
+        themeIcon.className = `fa-solid ${light ? "fa-moon" : "fa-sun"}`;
+        themeToggle.setAttribute("aria-label", `Switch to ${light ? "dark" : "light"} theme`);
+        document.querySelector('meta[name="theme-color"]').content = light ? "#f2f2ef" : "#09090b";
+    };
+    applyTheme(savedTheme || "dark");
+    themeToggle.addEventListener("click", () => {
+        const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        localStorage.setItem("sonicspace-theme", nextTheme);
+        applyTheme(nextTheme);
+    });
 
     showAlbums();
 
@@ -347,6 +375,7 @@ if (libraryBtn) {
         percent = Math.max(0, Math.min(100, percent));
 
         circle.style.left = percent + "%";
+        seekbar.style.setProperty("--progress", percent + "%");
 
         if (currentAudio.duration) {
             currentAudio.currentTime = (percent * currentAudio.duration) / 100;
@@ -372,6 +401,7 @@ if (libraryBtn) {
 
         let percent = (currentAudio.currentTime / currentAudio.duration) * 100;
         circle.style.left = percent + "%";
+        seekbar.style.setProperty("--progress", percent + "%");
 
         songTime.innerText =
             `${formatTime(currentAudio.currentTime)} / ${formatTime(currentAudio.duration)}`;

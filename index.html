@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sonicspace-musicweb</title> 
+    <meta name="theme-color" content="#0b0b0d">
+    <meta name="description" content="A personal space to discover and play your favorite music.">
+    <title>Sonic Space — Music for your moment</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="utility.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
@@ -15,7 +17,7 @@
 <body>
     <div class="container flex">
 
-        <div class="left bg-black bg-black">
+        <div class="left bg-black">
 
             <div class="library bg-grey m-1 p-1">
                 <div class="heading">
@@ -41,21 +43,26 @@
 
                 </div>
                 <h3>Sonic Space</h3>
-                <p>Discover music, enjoy beats, and explore albums all in one place🎵</p>
+                <p>Your personal space to discover music, enjoy the moment, and explore new sounds.</p>
             </div>
         </div>
         <div class="right bg-grey rounded">
             <div class="header">
                 <div class="nav">
                     <i class="fa-solid fa-bars hamburger"></i>
-                    <i class="fa-solid fa-house homeBtn"></i>
+                    <button class="icon-button homeBtn" aria-label="Go to home"><i class="fa-solid fa-house"></i></button>
                 </div>
                 <div class="buttons">
-                    <button class="navBtn" id="libraryBtn">Playlist</button>
+                    <button class="navBtn" id="libraryBtn"><i class="fa-solid fa-music"></i><span>Playlist</span></button>
+                    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme"><i class="fa-solid fa-sun"></i></button>
                 </div>
             </div>
             <div class="spotifyPlaylists">
-                <h1>Songs Albums</h1>
+                <div class="welcome-row">
+                    <div><span class="eyebrow"><span class="live-dot"></span> YOUR SOUNDTRACK STARTS HERE</span><h1>Find your <span>frequency.</span></h1><p class="welcome-copy">A little space for the songs that move you.</p></div>
+                    <div class="hero-note"><i class="fa-solid fa-headphones"></i><span>Take a moment.<br><strong>Press play.</strong></span></div>
+                </div>
+                <div class="section-heading"><div><span class="eyebrow">HANDPICKED FOR YOU</span><h2>Made for your mood</h2></div><span class="album-count">03 COLLECTIONS</span></div>
                 <div class="cartContainer">
                     <!-- ========= -->
                     <div class="cart">
@@ -68,7 +75,7 @@
                     </div>
                 </div>
                 <!-- ====== playbar ===== -->
-                <div class="playbar">
+                <div class="playbar" aria-label="Music player">
 
                     <!-- LEFT: SONG INFO + COVER -->
                     <div class="songinfo">
