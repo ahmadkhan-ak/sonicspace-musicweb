@@ -17,7 +17,7 @@
 <body>
     <div class="container flex">
 
-        <div class="left bg-black">
+        <aside class="left bg-black" id="playlistSidebar" aria-label="Playlist sidebar">
 
             <div class="library bg-grey m-1 p-1">
                 <div class="heading">
@@ -28,7 +28,9 @@
                         </h2>
                     </div>
                     <div>
-                        <i class="fa-solid fa-xmark closeSidebar"></i>
+                        <button class="closeSidebar" type="button" aria-label="Close playlist sidebar" title="Close playlist">
+                            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                        </button>
                     </div>
                 </div>
                 <div class="songlist">
@@ -45,15 +47,15 @@
                 <h3>Sonic Space</h3>
                 <p>Your personal space to discover music, enjoy the moment, and explore new sounds.</p>
             </div>
-        </div>
+        </aside>
         <div class="right bg-grey rounded">
             <div class="header">
                 <div class="nav">
-                    <i class="fa-solid fa-bars hamburger"></i>
+                    <button class="hamburger" type="button" aria-label="Open playlist sidebar" aria-controls="playlistSidebar" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
                     <button class="icon-button homeBtn" aria-label="Go to home"><i class="fa-solid fa-house"></i></button>
                 </div>
                 <div class="buttons">
-                    <button class="navBtn" id="libraryBtn"><i class="fa-solid fa-music"></i><span>Playlist</span></button>
+                    <button class="navBtn" id="libraryBtn" aria-controls="playlistSidebar" aria-expanded="false"><i class="fa-solid fa-music"></i><span>Playlist</span></button>
                     <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme"><i class="fa-solid fa-sun"></i></button>
                 </div>
             </div>

@@ -290,7 +290,7 @@ if (homeBtn) {
         updateAlbumIcons(0, false);
 
         // close sidebar on mobile (optional UX improvement)
-        sidebar.classList.remove("active");
+        if (window.innerWidth <= 1050) closeSidebar();
 
         window.scrollTo({ top: 0, behavior: "smooth" });
     });
@@ -301,11 +301,11 @@ let libraryBtn = document.getElementById("libraryBtn");
 
 if (libraryBtn) {
     libraryBtn.addEventListener("click", () => {
-        sidebar.classList.add("active");
-
-        document.querySelector(".songlist").scrollIntoView({
-            behavior: "smooth"
-        });
+        if (sidebar.classList.contains("active")) {
+            closeSidebar();
+            return;
+        }
+        openSidebar();
     });
 }
 
@@ -408,14 +408,27 @@ if (libraryBtn) {
     });
 
     // SIDEBAR
-    hamburger.addEventListener("click", () => {
+    const openSidebar = () => {
+        sidebar.classList.remove("closed");
         sidebar.classList.add("active");
-         document.body.style.overflow = "hidden";
-    });
-
-    closeBtn.addEventListener("click", () => {
+        document.body.style.overflow = window.innerWidth <= 1050 ? "hidden" : "";
+        hamburger.setAttribute("aria-expanded", "true");
+        libraryBtn?.setAttribute("aria-expanded", "true");
+    };
+    const closeSidebar = () => {
         sidebar.classList.remove("active");
-        document.body.style.overflow = "auto";
+        sidebar.classList.add("closed");
+        document.body.style.overflow = "";
+        hamburger.setAttribute("aria-expanded", "false");
+        libraryBtn?.setAttribute("aria-expanded", "false");
+    };
+
+    if (window.innerWidth > 1050) sidebar.classList.add("active");
+
+    hamburger.addEventListener("click", openSidebar);
+    closeBtn.addEventListener("click", closeSidebar);
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeSidebar();
     });
 }
 
