@@ -85,6 +85,34 @@ body {
     scrollbar-gutter: stable;
 }
 .library .songlist ul { max-height: none; overflow: visible; }
+
+/* Self-contained icon glyphs keep every control visible without a remote font. */
+i[class*="fa-"] {
+    display: inline-grid;
+    place-items: center;
+    font-family: "Segoe UI Symbol", "Arial Unicode MS", sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1;
+}
+i.fa-bars::before { content: "☰"; }
+i.fa-house::before { content: "⌂"; }
+i.fa-xmark::before { content: "×"; font-size: 1.7em; }
+i.fa-sun::before { content: "☼"; }
+i.fa-moon::before { content: "☾"; }
+i.fa-music::before { content: "♫"; }
+i.fa-headphones::before { content: "♫"; }
+i.fa-shuffle::before { content: "⤨"; }
+i.fa-backward-step::before { content: "⏮"; }
+i.fa-forward-step::before { content: "⏭"; }
+i.fa-play::before,
+i.fa-circle-play::before { content: "▶"; }
+i.fa-pause::before,
+i.fa-circle-pause::before { content: "Ⅱ"; }
+i.fa-repeat::before { content: "↻"; }
+i.fa-volume-high::before { content: "◖))"; font-size: .8em; }
+i.fa-volume-low::before { content: "◖)"; font-size: .8em; }
+i.fa-volume-xmark::before { content: "◖×"; font-size: .8em; }
 @media (max-width: 1050px) {
     .left {
         height: 100dvh;
